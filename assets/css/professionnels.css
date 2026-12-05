@@ -17,3 +17,8 @@
 .professionals-contact .collection-cta__actions{align-items:flex-start}
 @media(max-width:1060px){.professionals-examples{grid-template-columns:repeat(2,minmax(0,1fr))}.professionals-contact .collection-cta{grid-template-columns:1fr}}
 @media(max-width:650px){.professionals-hero{padding-top:150px;padding-bottom:60px}.professionals-hero h1{font-size:clamp(46px,13vw,68px)}.professionals-examples{gap:10px}.professionals-examples .creation-card{height:260px}.professionals-steps{grid-template-columns:1fr}.professionals-steps .story-card{min-height:180px}.professionals-white-label{padding-top:25px;padding-bottom:45px}.professionals-contact{padding-bottom:80px}}
+
+.white-label-options{margin-top:44px}
+.white-label-options>.eyebrow{margin-bottom:18px}
+.white-label-options .story-card{min-height:190px}
+@media(max-width:650px){.white-label-options{margin-top:30px}}
